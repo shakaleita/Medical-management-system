@@ -1,5 +1,11 @@
 # Medical Management System
 
+<!-- DS9-discovery -->
+**Medical inventory management system in C# — source code, local demo and automated tests.**
+
+Medical supplies inventory, stock receipts and issues, transaction references and stock balance validation. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **Every stock movement should explain the resulting balance.**
 
