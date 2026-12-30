@@ -1,5 +1,7 @@
 # Medical Management System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Medical inventory management system in C# — source code, local demo and automated tests.**
 
