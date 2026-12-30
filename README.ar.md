@@ -2,6 +2,10 @@
 
 # إدارة المستلزمات الطبية
 
+
+![مخطط آلية عمل Medical Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Medical-management-system) · [تحميل المشروع](https://github.com/shakaleita/Medical-management-system/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Medical-management-system/actions)
