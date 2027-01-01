@@ -129,3 +129,14 @@ The workflows run domain checks and local application checks on Windows/Linux, i
 | `.github/workflows/` | Automated verification |
 
 The original archived source remains separate pending redistribution-rights, dependency and security review. This new implementation does not claim authorship of the original archive or include its data, binaries or assets.
+
+## Atomic batch planning (new)
+
+Prepare a UTF-8 JSON file containing an array of 1–100 **mutating** command strings using the operation examples above. Stop any running local session first. Use only synthetic identifiers. Preview before committing:
+
+```powershell
+dotnet run --file app/DS9.cs -- --plan batch.json
+dotnet run --file app/DS9.cs -- --apply batch.json PLAN_SHA256
+```
+
+Replace PLAN_SHA256 with the exact digest printed by the preview. The planner replays the current journal in memory, validates every operation, and returns individual results without writing the journal. Applying recalculates the plan against the current state, rejects an incorrect or stale digest, then writes the entire journal using the existing atomic file replacement. No partial batch is written when an operation is invalid. The digest is not a signature or authentication mechanism. The preview may create the local workspace directory and lock file; it does not add business records. The self-test covers rejection, preview isolation, stale/repeated plans and restart. This remains a single-user plaintext synthetic-data workspace.
